@@ -15,6 +15,7 @@
 - Run Pylint CI with Python 3.14 and installed runtime dependencies.
 
 ### Fixed
+- Use `native_target_temperature` and expose thermostat limits as `min_temp`/`max_temp` in the climate entity (the former `target_temperature` is deprecated and stops working in Home Assistant 2027.11) and set `_attr_native_temperature_unit` instead of the deprecated `_attr_temperature_unit`.
 - Keep open and close enabled for blinds whose module reports no position (`blind_target` 255) instead of showing them as fully open (#4, #28).
 - Clear the opening/closing state of blinds without position feedback after the module's configured run time, since the module does not report its automatic stop.
 - Version frontend assets by content so updated control pages use a new JavaScript URL.
