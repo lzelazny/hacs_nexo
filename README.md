@@ -1,7 +1,7 @@
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/lzelazny/hacs_nexo/blob/main/README.md)
-[![pl](https://img.shields.io/badge/lang-pl-yellow.svg)](https://github.com/lzelazny/hacs_nexo/blob/main/README.pl.md)
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/lzelazny/home-assistant-nexo/blob/main/README.md)
+[![pl](https://img.shields.io/badge/lang-pl-yellow.svg)](https://github.com/lzelazny/home-assistant-nexo/blob/main/README.pl.md)
 
-# hacs_nexo – Unofficial Home Assistant Integration for Nexwell/Nexo System
+# home-assistant-nexo – Unofficial Home Assistant Integration for Nexwell/Nexo System
 
 **Simple, unofficial integration for exposing devices managed by the Nexwell/Nexo system via the Multimedia Card.**
 
@@ -64,11 +64,11 @@ Requires **Home Assistant 2026.11.0 or newer** and a Nexwell Multimedia Card rea
 
 ### Marketplace / HACS (recommended)
 
-1. [Open Nexo in Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=hacs_nexo&category=integration) and add the custom repository when prompted.
+1. [Open Nexo in Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=home-assistant-nexo&category=integration) and add the custom repository when prompted.
 2. Download the integration and restart Home Assistant if prompted.
 3. Open **Settings → Devices & services → Add integration → nexo** and enter the card's IP address and port (default: 8766).
 
-Until this repository is accepted into the public catalog, use the link above or add `https://github.com/lzelazny/hacs_nexo` as a custom repository with category **Integration**.
+Until this repository is accepted into the public catalog, use the link above or add `https://github.com/lzelazny/home-assistant-nexo` as a custom repository with category **Integration**.
 
 Future releases appear in Marketplace / HACS updates. Read the release notes, install the update, and restart Home Assistant when prompted.
 
@@ -97,5 +97,5 @@ To install the integration:
     
 ## License
 
-This project is licensed under the [Apache 2.0 License](https://github.com/lzelazny/hacs_nexo/blob/main/LICENSE).
+This project is licensed under the [Apache 2.0 License](https://github.com/lzelazny/home-assistant-nexo/blob/main/LICENSE).
 

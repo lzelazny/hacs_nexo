@@ -1,7 +1,7 @@
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/lzelazny/hacs_nexo/blob/main/README.md)
-[![pl](https://img.shields.io/badge/lang-pl-yellow.svg)](https://github.com/lzelazny/hacs_nexo/blob/main/README.pl.md)
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/lzelazny/home-assistant-nexo/blob/main/README.md)
+[![pl](https://img.shields.io/badge/lang-pl-yellow.svg)](https://github.com/lzelazny/home-assistant-nexo/blob/main/README.pl.md)
 
-# hacs_nexo – Nieoficjalna integracja Nexwell/Nexo dla Home Assistant
+# home-assistant-nexo – Nieoficjalna integracja Nexwell/Nexo dla Home Assistant
 
 **Nieoficjalna integracja umożliwiająca udostępnienie urządzeń zarządzanych przez system Nexwell/Nexo za pośrednictwem Karty Multimedialnej.**
 
@@ -40,11 +40,11 @@ Wymagany **Home Assistant 2026.11.0 lub nowszy** oraz Karta Multimedialna Nexwel
 
 ### Marketplace / HACS (zalecane)
 
-1. [Otwórz Nexo w Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=hacs_nexo&category=integration) i dodaj repozytorium niestandardowe, jeśli pojawi się takie pytanie.
+1. [Otwórz Nexo w Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=home-assistant-nexo&category=integration) i dodaj repozytorium niestandardowe, jeśli pojawi się takie pytanie.
 2. Pobierz integrację i uruchom ponownie Home Assistant, jeśli będzie to wymagane.
 3. Otwórz **Ustawienia → Urządzenia i usługi → Dodaj integrację → nexo** i podaj adres IP oraz port karty (domyślnie 8766).
 
-Do czasu przyjęcia do publicznego katalogu użyj powyższego linku lub dodaj `https://github.com/lzelazny/hacs_nexo` jako repozytorium niestandardowe typu **Integration**.
+Do czasu przyjęcia do publicznego katalogu użyj powyższego linku lub dodaj `https://github.com/lzelazny/home-assistant-nexo` jako repozytorium niestandardowe typu **Integration**.
 
 Nowe wydania pojawiają się w aktualizacjach Marketplace / HACS. Przeczytaj informacje o wydaniu, zainstaluj aktualizację i uruchom ponownie Home Assistant, gdy będzie to wymagane.
 
@@ -72,4 +72,4 @@ Aby zainstalować integrację:
 
 ## Licencja
 
-Projekt jest objęty licencją [Apache 2.0 License](https://github.com/lzelazny/hacs_nexo/blob/main/LICENSE).
+Projekt jest objęty licencją [Apache 2.0 License](https://github.com/lzelazny/home-assistant-nexo/blob/main/LICENSE).
