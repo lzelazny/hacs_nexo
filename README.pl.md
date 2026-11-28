@@ -36,6 +36,21 @@ Zewnętrzna usługa prognozy nie jest wymagana.
 
 ## Instalacja
 
+Wymagany **Home Assistant 2026.11.0 lub nowszy** oraz Karta Multimedialna Nexwell dostępna w sieci.
+
+### Marketplace / HACS (zalecane)
+
+1. [Otwórz Nexo w Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=hacs_nexo&category=integration) i dodaj repozytorium niestandardowe, jeśli pojawi się takie pytanie.
+2. Pobierz integrację i uruchom ponownie Home Assistant, jeśli będzie to wymagane.
+3. Otwórz **Ustawienia → Urządzenia i usługi → Dodaj integrację → nexo** i podaj adres IP oraz port karty (domyślnie 8766).
+
+Do czasu przyjęcia do publicznego katalogu użyj powyższego linku lub dodaj `https://github.com/lzelazny/hacs_nexo` jako repozytorium niestandardowe typu **Integration**.
+
+Nowe wydania pojawiają się w aktualizacjach Marketplace / HACS. Przeczytaj informacje o wydaniu, zainstaluj aktualizację i uruchom ponownie Home Assistant, gdy będzie to wymagane.
+
+### Instalacja ręczna
+
+
 Aby zainstalować integrację:
 
 1. **Skopiuj folder `nexo`** do katalogu `custom_components` w Home Assistant.

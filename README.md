@@ -60,6 +60,21 @@ by Home Assistant. No external forecast service is required.
 
 ## Installation
 
+Requires **Home Assistant 2026.11.0 or newer** and a Nexwell Multimedia Card reachable on your network.
+
+### Marketplace / HACS (recommended)
+
+1. [Open Nexo in Marketplace / HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lzelazny&repository=hacs_nexo&category=integration) and add the custom repository when prompted.
+2. Download the integration and restart Home Assistant if prompted.
+3. Open **Settings → Devices & services → Add integration → nexo** and enter the card's IP address and port (default: 8766).
+
+Until this repository is accepted into the public catalog, use the link above or add `https://github.com/lzelazny/hacs_nexo` as a custom repository with category **Integration**.
+
+Future releases appear in Marketplace / HACS updates. Read the release notes, install the update, and restart Home Assistant when prompted.
+
+### Manual installation
+
+
 To install the integration:
 
 1. **Copy the `nexo` folder** into your Home Assistant `custom_components` directory.

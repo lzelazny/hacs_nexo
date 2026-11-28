@@ -1,6 +1,11 @@
 ## [Unreleased]
 
+## [1.6.0] - 2026-11-28
+
+Requires Home Assistant 2026.11.0 or newer.
+
 ### Added
+- Integration icon and Marketplace/HACS installation links.
 - Nexo gear control page with collapsible General Information, Send command and Inspect Init JSON sections, without a sidebar entry.
 - Connection details, init resource statistics, command sending and saved command names on the control page.
 - Latest init JSON snapshots with receipt times, search, copy and download, plus native diagnostics with common secrets redacted.
