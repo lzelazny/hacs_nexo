@@ -1,5 +1,11 @@
 ## [Unreleased]
 
+### Fixed
+- Avoid gate state update errors when the Nexo module reports a value other than the open or closed endpoint.
+- Remember the last known gate position across updates so opening and locking states follow subsequent movement cycles.
+- Keep the gate state unknown at startup until a known position is reported, instead of assuming it is closing or locked.
+- Update repository links in the manifest and both READMEs to `lzelazny/home-assistant-nexo`.
+
 ## [1.6.0] - 2026-11-28
 
 Requires Home Assistant 2026.11.0 or newer.
